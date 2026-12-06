@@ -1,0 +1,142 @@
+[
+  {
+    "id": "prov-1",
+    "name": "Tariq Mehmood",
+    "service": "Split & Inverter AC Technician",
+    "category": "Home Services",
+    "areas": [
+      "Malir",
+      "Quaidabad"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 124,
+    "verified": true,
+    "experience": "8 years experience",
+    "priceRange": "PKR 1,500 – 4,500",
+    "photo": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80",
+    "bio": "Specializes in inverter AC servicing, gas top-up, PCB diagnostics, and seasonal maintenance for homes."
+  },
+  {
+    "id": "prov-2",
+    "name": "Sanaullah Khan",
+    "service": "Licensed Electrician & UPS Setup",
+    "category": "Home Services",
+    "areas": [
+      "Quaidabad",
+      "Korangi",
+      "Malir"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 98,
+    "verified": true,
+    "experience": "7 years experience",
+    "priceRange": "PKR 1,000 – 3,800",
+    "photo": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80",
+    "bio": "Safe domestic wiring, distribution boards, inverter changeover switches, and water pump electrical faults."
+  },
+  {
+    "id": "prov-3",
+    "name": "Nurse Farhana Siddiqui",
+    "service": "Home Nursing & Elderly Care",
+    "category": "Health",
+    "areas": [
+      "Gulshan",
+      "Malir"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 152,
+    "verified": true,
+    "experience": "10 years experience",
+    "priceRange": "PKR 2,000 – 5,500",
+    "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+    "bio": "Compassionate at-home nursing care, vitals monitoring, post-surgery dressing, and senior patient assistance."
+  },
+  {
+    "id": "prov-4",
+    "name": "Dr. Kamran Raza",
+    "service": "Family Physician Home Visit",
+    "category": "Health",
+    "areas": [
+      "DHA",
+      "Gulshan"
+    ],
+    "rating": 4.7,
+    "reviewsCount": 86,
+    "verified": true,
+    "experience": "9 years experience",
+    "priceRange": "PKR 2,500 – 5,000",
+    "photo": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80",
+    "bio": "General medical consultations, fever and seasonal illness checkups, and prescription guidance at home."
+  },
+  {
+    "id": "prov-5",
+    "name": "Bilal Ahmed",
+    "service": "Utility Bills & Solar Meter Desk",
+    "category": "Bills & Top-ups",
+    "areas": [
+      "Malir",
+      "Quaidabad",
+      "DHA"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 73,
+    "verified": true,
+    "experience": "5 years experience",
+    "priceRange": "PKR 500 – 1,500",
+    "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
+    "bio": "Helps households organize electricity, gas, internet, and water bill payments plus mobile top-up support."
+  },
+  {
+    "id": "prov-6",
+    "name": "Hina Tariq",
+    "service": "Household Billing & Recharge Coordinator",
+    "category": "Bills & Top-ups",
+    "areas": [
+      "Gulshan",
+      "Korangi"
+    ],
+    "rating": 4.6,
+    "reviewsCount": 61,
+    "verified": true,
+    "experience": "4 years experience",
+    "priceRange": "PKR 500 – 1,200",
+    "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
+    "bio": "Reliable monthly bill tracking, payment reminders, and mobile package/top-up assistance for families."
+  },
+  {
+    "id": "prov-7",
+    "name": "Zainab Farooq",
+    "service": "Science & Math Home Tutor",
+    "category": "Education",
+    "areas": [
+      "Gulshan",
+      "Malir",
+      "DHA"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 110,
+    "verified": true,
+    "experience": "6 years experience",
+    "priceRange": "PKR 1,200 – 3,500",
+    "photo": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=600&q=80",
+    "bio": "Structured concept building, homework support, and exam preparation for school students."
+  },
+  {
+    "id": "prov-8",
+    "name": "Usman Ghani",
+    "service": "Web & Computer Basics Tutor",
+    "category": "Education",
+    "areas": [
+      "Quaidabad",
+      "Korangi",
+      "Gulshan"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 89,
+    "verified": true,
+    "experience": "5 years experience",
+    "priceRange": "PKR 1,500 – 4,000",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+    "bio": "Practical coaching in computer fundamentals, office tools, HTML/CSS/JavaScript, and graphic design basics."
+  }
+]
